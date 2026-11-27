@@ -1,0 +1,60 @@
+.rebrandino-admin{--rebrandino-green:#0C875B;--rebrandino-dark:#101713;max-width:none;width:auto;min-width:0;margin:20px 20px 24px;direction:inherit}
+.rebrandino-admin *{box-sizing:border-box}
+.rebrandino-head{min-height:140px;display:flex;justify-content:space-between;align-items:center;gap:22px;padding:26px 30px;background:linear-gradient(115deg,#101713,#173b2b);border-radius:18px;color:#fff}
+.rebrandino-head h1{color:#fff;font-size:30px;line-height:1.25;font-weight:750;margin:5px 0}
+.rebrandino-head p{color:#bdcec3;max-width:650px;margin:0;font-size:13px}
+.rebrandino-kicker{font-size:10px;letter-spacing:2px;color:#7fc5a2;font-weight:800}
+.rebrandino-version{color:#d2e9dc;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.15);padding:8px 12px;border-radius:24px;font-weight:600}
+.rebrandino-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 20px;padding:9px;background:#fff;border:1px solid #e0e7e2;border-radius:12px}
+.rebrandino-tabs a{display:inline-flex;text-decoration:none;border-radius:8px;padding:9px 14px;font-weight:600;color:#334239;line-height:1.35}
+.rebrandino-tabs a:hover{background:#e6f3eb;color:#096a45}
+.rebrandino-tabs a.is-active{background:var(--rebrandino-green);color:#fff}
+.rebrandino-content{width:100%;max-width:none;min-width:0}
+.rebrandino-card{background:#fff;border:1px solid #dce5de;border-radius:15px;margin:0 0 16px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,.025)}
+.rebrandino-card h2{font-size:18px;line-height:1.4;margin:0 0 20px;color:#213a2a}
+.rebrandino-card h3{font-size:14px;margin:21px 0 10px}
+.rebrandino-descr{color:#5b6d61;margin:-13px 0 20px;font-size:13px}
+.rebrandino-field{display:grid;grid-template-columns:minmax(170px,230px) minmax(0,1fr);align-items:center;column-gap:18px;row-gap:5px;border-top:1px solid #eef2ed;padding:15px 0}
+.rebrandino-field>label,.rebrandino-field>strong{font-size:13px;font-weight:620;color:#2b4033}
+.rebrandino-field>label+input[type=checkbox]{justify-self:start}
+.rebrandino-field input:not([type=checkbox]),.rebrandino-field textarea,.rebrandino-field select{max-width:none;width:100%;min-width:0;border-color:#cddad1;border-radius:7px;min-height:38px}
+.rebrandino-field input[type=color]{width:72px;max-width:none;height:42px;padding:3px}
+.rebrandino-field .description{grid-column:2;color:#65776b;margin:0}
+.rebrandino-media{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.rebrandino-media input{flex:1 1 280px}
+.rebrandino-media-preview{grid-column:2}
+.rebrandino-media-preview img{max-width:190px;max-height:100px;object-fit:contain;border:1px solid #e1e8e3;border-radius:7px;padding:6px;margin-top:6px}
+.rebrandino-checkbox-grid{grid-column:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px 16px}
+.rebrandino-checkbox-grid label{font-weight:400;font-size:13px}
+.rebrandino-checkbox-grid input{margin-inline-end:5px}
+.rebrandino-panel{margin:16px 0;padding:16px 18px;border:1px solid #d7e4da;border-radius:12px}
+.rebrandino-panel legend{font-size:14px;font-weight:700;padding:0 8px}
+.rebrandino-panel .rebrandino-field{grid-template-columns:minmax(160px,215px) minmax(0,1fr)}
+.rebrandino-inline-check{display:inline-flex;align-items:center;gap:5px;margin:0 0 12px 16px;font-size:13px}
+.rebrandino-menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:12px}
+.rebrandino-menu-group{padding:15px;border:1px solid #e1e9e3;border-radius:10px}
+.rebrandino-menu-group label{display:block;font-size:13px;line-height:1.65;margin:5px 0}
+.rebrandino-menu-group .rebrandino-sub{padding-inline-start:22px;font-size:12px;color:#647369}
+.rebrandino-actions{margin:22px 0 26px;position:sticky;bottom:10px;z-index:3;display:inline-flex;padding:8px;background:rgba(255,255,255,.94);border:1px solid #e1ece4;border-radius:12px;box-shadow:0 5px 24px rgba(0,0,0,.08)}
+.rebrandino-admin .button-primary{background:var(--rebrandino-green);border-color:var(--rebrandino-green)}
+.rebrandino-admin .button-primary:hover,.rebrandino-admin .button-primary:focus{background:#086b48;border-color:#086b48}
+.rebrandino-foot{font-size:11px;color:#789083;padding:8px 3px 20px}
+.rebrandino-foot a{color:#0C875B}
+.rebrandino-reset-form select{min-width:180px}
+@media(max-width:780px){.rebrandino-admin{margin:12px 12px 20px}.rebrandino-head{padding:20px;min-height:110px}.rebrandino-head h1{font-size:24px}.rebrandino-card{padding:18px}.rebrandino-field,.rebrandino-panel .rebrandino-field{grid-template-columns:1fr;gap:10px}.rebrandino-field .description,.rebrandino-media-preview,.rebrandino-checkbox-grid{grid-column:1}.rebrandino-tabs{overflow:auto}.rebrandino-tabs a{font-size:12px;white-space:nowrap}.rebrandino-head .rebrandino-version{display:none}}
+
+.rebrandino-panel-preview{min-height:0;max-width:100%;margin:12px 0 0;padding:12px 16px;border:1px dashed #bbd4c3;border-radius:9px;display:none;overflow:auto}.rebrandino-panel-preview:not(:empty){display:block}.rebrandino-panel-preview img{max-width:100%;height:auto}.rebrandino-panel-preview.rebrandino-loading{opacity:.5}
+
+/* ReBrandino 1.0.1 — full-width settings and RTL-safe form layout. */
+.rebrandino-admin .rebrandino-content,.rebrandino-admin .rebrandino-card,.rebrandino-admin .rebrandino-field,.rebrandino-admin .rebrandino-panel{min-width:0;max-width:none}
+.rebrandino-admin .rebrandino-content>form{width:100%;max-width:none}
+.rebrandino-admin .rebrandino-field>.rebrandino-media,.rebrandino-admin .rebrandino-field>.rebrandino-checkbox-grid{width:100%;min-width:0}
+.rebrandino-admin .rebrandino-media input{flex:1 1 240px;min-width:100px;width:auto;max-width:none}
+.rebrandino-admin .rebrandino-field :is(input[type=text],input[type=url],input[type=number],input[type=color],textarea,select){box-shadow:none}
+.rebrandino-admin .rebrandino-field :is(input[type=text],input[type=url],input[type=number],textarea,select):focus{border-color:var(--rebrandino-green);box-shadow:0 0 0 1px var(--rebrandino-green)}
+.rebrandino-admin .rebrandino-field input[type=checkbox]{width:16px;min-width:16px;height:16px;min-height:16px;margin:0;justify-self:start;align-self:center;accent-color:var(--rebrandino-green)}
+.rebrandino-admin .rebrandino-field .description{max-width:100%;line-height:1.7}
+.rebrandino-admin .rebrandino-actions{max-width:100%;}
+.rebrandino-admin .rebrandino-tabs{width:100%;}
+@media(max-width:900px){.rebrandino-admin .rebrandino-field,.rebrandino-admin .rebrandino-panel .rebrandino-field{grid-template-columns:minmax(130px,180px) minmax(0,1fr)}}
+@media(max-width:780px){.rebrandino-admin .rebrandino-field,.rebrandino-admin .rebrandino-panel .rebrandino-field{grid-template-columns:minmax(0,1fr)}.rebrandino-admin .rebrandino-field .description,.rebrandino-admin .rebrandino-media-preview,.rebrandino-admin .rebrandino-checkbox-grid{grid-column:1}.rebrandino-admin .rebrandino-field input[type=checkbox]{justify-self:start}}

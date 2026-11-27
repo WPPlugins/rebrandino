@@ -1,0 +1,57 @@
+/* ReBrandino — self-contained WordPress login presentation */
+/* The accent is provided by REBRANDINO_Login::assets; all surfaces and glows follow it. */
+body.login{background-color:var(--rebrandino-login-bg,#101915);background-image:radial-gradient(circle at 12% 4%,rgba(var(--rebrandino-accent-rgb,12,135,91),.24),transparent 43%),radial-gradient(circle at 88% 96%,rgba(var(--rebrandino-accent-rgb,12,135,91),.20),transparent 48%),linear-gradient(155deg,var(--rebrandino-login-bg-deep,#111b16),var(--rebrandino-login-bg,#101915) 65%);background-attachment:fixed;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:var(--rebrandino-login-font,system-ui,-apple-system,"Segoe UI",sans-serif);color:#f5f8f6}
+body.login #login{flex:0 0 auto;width:min(420px,calc(100% - 38px));padding:clamp(24px,4vh,54px) 0;margin:0 auto;font-family:var(--rebrandino-login-font,system-ui,-apple-system,"Segoe UI",sans-serif)}
+/* Force the same chosen font on headings and controls; leave WordPress icon glyphs intact. */
+body.login #login :is(h1,h2,h3,p,label,input,button,select,textarea,a):not(.dashicons),body.login #login .rebrandino-login-intro :is(h1,p){font-family:var(--rebrandino-login-font,system-ui,-apple-system,"Segoe UI",sans-serif)}
+body.login #login h1 a{height:var(--rebrandino-logo-height,72px);width:var(--rebrandino-logo-width,200px);background-size:contain;max-width:100%;margin:0 auto 22px;background-position:center center}
+body.login #login .rebrandino-login-intro{text-align:center;margin:0 0 24px}
+body.login #login .rebrandino-login-intro h1{font-size:26px;letter-spacing:-.02em;line-height:1.35;font-weight:750;color:#fff;padding:0;margin:0 0 7px}
+body.login #login .rebrandino-login-intro p{font-size:13px;color:#9faea5;line-height:1.75;margin:0}
+body.login form{background:linear-gradient(180deg,rgba(var(--rebrandino-accent-rgb,12,135,91),.08),rgba(255,255,255,.045)),var(--rebrandino-form-bg,#202924);backdrop-filter:blur(18px);border:1px solid rgba(var(--rebrandino-accent-rgb,12,135,91),.22);border-radius:20px;box-shadow:0 18px 48px rgba(0,0,0,.32);padding:30px}
+body.login label{color:#eef4ef;font-size:13px;font-weight:600}
+body.login form .input,body.login form input[type=password],body.login form input[type=text]{background:var(--rebrandino-input-bg,#1b2520);border:1px solid rgba(var(--rebrandino-accent-rgb,12,135,91),.32);border-radius:10px;color:#fff;font-size:15px;min-height:45px;box-shadow:none;margin-top:7px;padding:9px 12px}
+body.login form .input:focus{border-color:var(--rebrandino-accent,#0C875B);box-shadow:0 0 0 2px rgba(var(--rebrandino-accent-rgb,12,135,91),.22)}
+body.login .button-primary{background:var(--rebrandino-accent,#0C875B);color:var(--rebrandino-button-text,#fff);border-color:transparent;border-radius:10px;padding:8px 18px;min-height:43px;box-shadow:none;text-shadow:none;font-weight:650}
+body.login .button-primary:hover,body.login .button-primary:focus{background:var(--rebrandino-accent-hover,#096e4a);color:var(--rebrandino-button-hover-text,#fff);border-color:transparent;box-shadow:0 0 0 2px rgba(var(--rebrandino-accent-rgb,12,135,91),.24)}
+body.login #nav,body.login #backtoblog{text-align:center;padding:0;margin:18px 0 0}
+body.login #nav a,body.login #backtoblog a{color:#bdc9c0}
+body.login #nav a:hover,body.login #backtoblog a:hover{color:#fff}
+body.login #login_error,body.login .message,body.login .success{border-left-color:var(--rebrandino-accent,#0C875B);color:#253329;border-radius:8px}
+body.login .language-switcher{margin:20px auto 0;color:#c6d0c8}
+body.login .privacy-policy-page-link a{color:#c1ccc5}
+/* Keep WordPress' native show/hide-password control inside its input.
+   Scoped to the password wrapper so other WordPress buttons are unaffected. */
+body.login #login form .wp-pwd{position:relative;display:block;width:100%}
+body.login #login form .wp-pwd .input{box-sizing:border-box;display:block;width:100%;padding-right:54px}
+body.login #login form .wp-pwd .wp-hide-pw,
+body.login #login form .wp-pwd .wp-hide-pw.button,
+body.login #login form .wp-pwd .wp-hide-pw.button-secondary{
+    position:absolute;top:calc(50% + 3px);right:8px;left:auto;
+    transform:translateY(-50%);z-index:2;
+    display:inline-flex;align-items:center;justify-content:center;
+    width:34px;min-width:34px;height:34px;min-height:34px;
+    padding:0;margin:0;border:0;border-radius:8px;
+    background:transparent;color:var(--rebrandino-accent,#0C875B);
+    box-shadow:none;text-shadow:none;outline:none;line-height:1;
+    cursor:pointer;
+}
+body.login #login form .wp-pwd .wp-hide-pw:hover,
+body.login #login form .wp-pwd .wp-hide-pw:focus{
+    background:rgba(var(--rebrandino-accent-rgb,12,135,91),.14);
+    color:var(--rebrandino-accent,#0C875B);
+    border:0;box-shadow:none;outline:none;
+}
+body.login #login form .wp-pwd .wp-hide-pw:focus-visible{
+    outline:2px solid var(--rebrandino-accent,#0C875B);
+    outline-offset:1px;
+}
+body.login #login form .wp-pwd .wp-hide-pw .dashicons{
+    display:block;width:20px;height:20px;
+    font-family:dashicons;font-size:20px;line-height:20px;
+    margin:0;padding:0;pointer-events:none;
+}
+@media(max-width:520px){body.login #login{padding:22px 0}body.login form{padding:24px 20px;border-radius:16px}body.login #login .rebrandino-login-intro h1{font-size:22px}}
+
+/* On reduced-height screens, natural document scrolling is preserved. */
+@media(max-height:600px){body.login #login{padding:16px 0}body.login .language-switcher{margin-top:6px}}

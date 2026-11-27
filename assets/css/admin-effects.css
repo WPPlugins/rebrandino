@@ -1,0 +1,12 @@
+/* ReBrandino optional sidebar shortcut. */
+#toplevel_page_rebrandino-brand-link .wp-menu-image:before {
+    content: "";
+    display: block;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 22px;
+    margin: 4px auto;
+    width: 28px;
+}
+#toplevel_page_rebrandino-brand-link .wp-menu-name { font-size: 12px; }

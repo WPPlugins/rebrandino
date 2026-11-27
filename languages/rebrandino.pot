@@ -1,0 +1,717 @@
+# Translations template for ReBrandino.
+# Copyright (C) 2026 Kleadi
+# This file is distributed under the same license as the ReBrandino project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ReBrandino 1.0.3\n"
+"Report-Msgid-Bugs-To: https://kleadi.com/\n"
+"POT-Creation-Date: 2026-11-25 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: includes/class-rebrandino-admin-page.php:271
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:292
+msgid "Account greeting"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:333
+msgid "Activity"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:334
+msgid "Additional widgets to hide"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:197
+msgid "Administration"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:284
+msgid "Administration browser title"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:444
+msgid "Administration only"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:403
+msgid "Administration options"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:313
+msgid "Agency footer link"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:295
+msgid "Agency icon"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:282
+msgid "Agency name"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:302
+msgid "Agency sidebar image"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:283
+msgid "Agency website"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:355
+msgid "Allow dismissal"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:20
+msgid "Appearance & Branding"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Apply dashboard widget rules by role"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:333
+msgid "At a Glance"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:265
+msgid "Authentication stays entirely inside WordPress."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Author"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:431
+msgid "Backup settings"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:363
+msgid "Beaver Builder page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:304
+msgid "Block editor exit icon"
+msgstr ""
+
+#: includes/class-rebrandino-admin-effects.php:68
+msgid "Brand"
+msgstr ""
+
+#: includes/class-rebrandino-admin-effects.php:68
+msgid "Brand shortcut"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:195
+msgid "Branding"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Categories"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:380
+msgid "Checked menus will be hidden from non-exempt accounts."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:249
+msgid "Choose"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:364
+msgid "Choose a page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:35
+msgid "Choose file"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:249
+msgid "Clear"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:299
+msgid "Collapsed sidebar image"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Comments"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:427
+msgid "Company logo"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:424
+msgid "Company or agency name"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:425
+msgid "Company website"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:200
+msgid "Configure the login page and WordPress administration in one place."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:359
+msgid "Content type"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:305
+msgid "Custom editor icon"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Custom fields"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:272
+msgid "Custom font (local recommended)"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:304
+msgid "Custom icon"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:196 includes/class-rebrandino-dashboard.php:59
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:426
+msgid "Dashboard and browser title"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:327
+msgid "Dashboard heading"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:328
+msgid "Dashboard icon"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:326
+msgid "Dashboard layout"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:304
+msgid "Default"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:304
+msgid "Default exit icon"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:270
+msgid "Description"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Discussion"
+msgstr ""
+
+#: includes/class-rebrandino-dashboard.php:110
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:340
+msgid "Dismissed panels can be restored for your account."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:409
+msgid "Edit screen panels"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:363
+msgid "Elementor page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:375
+msgid "Enable menu visibility rules"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:344
+msgid "Enable optional RSS widget"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:355
+msgid "Enable panel"
+msgstr ""
+
+#: includes/class-rebrandino-login.php:54
+msgid "Enter your account details to continue."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:333
+msgid "Events and News"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Excerpt"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:376
+msgid "Exempt administrator accounts"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:434
+msgid "Export JSON"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:431
+msgid "Export both the login page and administration settings as JSON."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:345
+msgid "Feed URL"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:347
+msgid "Feed icon"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:309
+msgid "Footer HTML"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:307
+msgid "Footer identity"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:310
+msgid "Footer image"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:311
+msgid "Footer link"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:308
+msgid "Footer text"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:355
+msgid "Full width"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:360
+msgid "HTML"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:269
+msgid "Heading"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Hide Activity"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Hide At a Glance"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Hide Quick Draft"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Hide Recent Comments"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:406
+msgid "Hide Screen Options"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Hide WordPress Events and News"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:285
+msgid "Hide WordPress toolbar logo"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Hide all regular dashboard widgets"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:405
+msgid "Hide contextual help"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:286
+msgid "Hide footer version label"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:404
+msgid "Hide frontend toolbar"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:273
+msgid "Hide language selector on login page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:407
+msgid "Hide noncritical maintenance notices"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:274
+msgid "Hide return-to-site link on login page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:374
+msgid "Hiding menu items changes the interface only, not permissions."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:198
+msgid "Import / Export"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:439
+msgid "Import JSON"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:436
+msgid "Import a ReBrandino backup, or an administration settings JSON file from an earlier version."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:348
+msgid "Introduction"
+msgstr ""
+
+#: includes/class-rebrandino-dashboard.php:96
+msgid "Invalid panel."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:49
+msgid "Invalid settings section."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:266
+msgid "Login logo"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:444
+msgid "Login only"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:195
+msgid "Login page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:265
+msgid "Login screen"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:291
+msgid "Logo accessible name"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:268
+msgid "Logo alternative text"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:267
+msgid "Logo destination"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:276
+msgid "Logo height (px)"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:293
+msgid "Logo width"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:275
+msgid "Logo width (px)"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:374
+msgid "Menu visibility"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:196
+msgid "Menus"
+msgstr ""
+
+#: includes/class-rebrandino-dashboard.php:18
+msgid "News feed"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:349
+msgid "Number of entries"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:363
+msgid "Page for regular content"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:412
+msgid "Pages"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:354
+msgid "Panel"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:361
+msgid "Panel HTML"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:358
+msgid "Panel title"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:309
+msgid "Permitted HTML is filtered for safety."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:35
+msgid "Please choose a supported font file."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:412
+msgid "Posts"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:277
+msgid "Preview login page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:370
+msgid "Preview panel content"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:333
+msgid "Quick Draft"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:197 includes/class-rebrandino-admin-page.php:423
+msgid "Quick setup"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:343
+msgid "RSS feed widget"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:200
+msgid "ReBrandino"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:329
+msgid "Remove unused widget placeholder borders"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:441
+msgid "Reset a single area. Existing backups and old database values are not deleted."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:444
+msgid "Reset selected area"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:441
+msgid "Reset settings"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:35
+msgid "Reset the selected settings to their defaults?"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:228
+msgid "Restore dismissed welcome panels"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:436
+msgid "Restore settings"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Revisions"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:330
+msgid "Roles affected by dashboard rules"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:224
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:376
+msgid "Selected users see all menus regardless of the visibility rules."
+msgstr ""
+
+#: includes/class-rebrandino-dashboard.php:76
+msgid "Set a valid feed URL in the plugin settings."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:423
+msgid "Set your company identity across the toolbar, dashboard, sidebar and footer."
+msgstr ""
+
+#: rebrandino.php:52
+msgid "Settings"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:201
+msgid "Settings navigation"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:209
+msgid "Settings updated."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:350
+msgid "Show excerpts"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:355
+msgid "Show title"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:297
+msgid "Sidebar and editor"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:298
+msgid "Sidebar image"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:301
+msgid "Sidebar image description"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:300
+msgid "Sidebar image link"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:380
+msgid "Sidebar menus to hide"
+msgstr ""
+
+#: includes/class-rebrandino-login.php:53
+msgid "Sign in to your account"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:333
+msgid "Site Health"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:281
+msgid "Site and agency identity"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Slug"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Tags"
+msgstr ""
+
+#: includes/class-rebrandino-dashboard.php:81
+msgid "The feed is unavailable."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:209
+msgid "The file could not be imported."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:272
+msgid ""
+"The site font is used by default when available from WordPress typography settings. Selecting a "
+"custom font overrides it on the entire login screen."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:409
+msgid "These choices affect only the edit screen interface."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:288
+msgid "Toolbar identity"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:392
+msgid "Toolbar items to hide"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:289 includes/class-rebrandino-admin-page.php:304
+msgid "Toolbar logo"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:290
+msgid "Toolbar logo link"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:411
+msgid "Trackbacks"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:339
+msgid "Two optional panels may show HTML or content from an existing page."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:312
+msgid "Use agency icon in footer"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:294
+msgid "Use agency icon in toolbar"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:314
+msgid "Use agency name as footer credit"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:303
+msgid "Use agency sidebar image"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:35
+msgid "Use this file"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:368
+msgid "Visible to roles"
+msgstr ""
+
+#: includes/class-rebrandino-dashboard.php:25
+msgid "Welcome"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:339
+msgid "Welcome panels"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:343
+msgid "When enabled, the server requests the specified feed provider."
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:346
+msgid "Widget title"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:360
+msgid "WordPress page"
+msgstr ""
+
+#: includes/class-rebrandino-admin-page.php:38
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-rebrandino-dashboard.php:93
+msgid "You must be signed in."
+msgstr ""
+
